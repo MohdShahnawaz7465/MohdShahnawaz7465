@@ -4,7 +4,7 @@
 
 ### 💻 Full-Stack Developer · ML Engineer · Open-Source Contributor
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+Modern+Web+Apps+%26+Applied+AI+Systems;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+FastAPI;Computer+Vision+(YOLO11%2C+EfficientNet)+%26+RAG+Pipelines;Merged+Open-Source+Contributor+%40+Databricks+Labs+(dqx)" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+Modern+Web+Apps+%26+Applied+AI+Systems;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+FastAPI;Computer+Vision+(YOLO11%2C+EfficientNet)+%26+RAG+Pipelines;Merged+PRs+%40+Databricks+(dqx)+%C2%B7+Open+PRs+%40+Payload%2C+Bolna+%26+LightGBM" alt="Typing Animation"/>
 
 <br/><br/>
 
@@ -43,7 +43,7 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 
 - 🎓 **B.Tech CS & IT (2024–2028)** — GL Bajaj Institute of Technology & Management
 - 📊 **CGPA: 7.9 / 10**
-- 🧩 **Open-Source Contributor** — 2 Merged PRs @ **Databricks Labs (`dqx`)**, plus contributions @ **Bolna AI** & **Quay Labs**
+- 🧩 **Open-Source Contributor** — 2 Merged PRs @ **Databricks Labs (`dqx`)** · Open PRs @ **Payload CMS**, **Bolna AI** & **LightGBM** · Design adopted @ **Quay Labs (`thencee`)**
 - 🌐 **Full-Stack Web:** `React`, `Next.js`, `TypeScript`, `Node.js`, `Express.js`, `FastAPI`
 - 🤖 **Applied AI & ML:** `YOLO11`, `EfficientNet-B0`, `OpenCV`, `ChromaDB (RAG)`, `Agentic AI`
 - 📍 **Greater Noida, Delhi-NCR** — Available immediately for Software, Full-Stack, or ML Engineering internships
@@ -59,16 +59,8 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 <!-- PROFILE PHOTO -->
 <img
   src="https://github.com/MohdShahnawaz7465.png"
-  width="250"
+  width="240"
   alt="Mohd Shahnawaz"
-  style="border-radius:50%;"
-/>
-
-<br/><br/>
-
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=280&lines=Code+%E2%86%92+Test+%E2%86%92+Ship;Full-Stack+%2B+Applied+AI;Open-Source+Contributor"
-  alt="Developer Animation"
 />
 
 <br/><br/>
@@ -108,7 +100,7 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 
 <br/><br/>
 
-`Zustand` · `React Flow` · `Recharts` · `Zod` · `asyncio` · `Pydantic v2` · `ChromaDB` · `PySpark` · `YOLO11` · `OpenCV` · `Pytest` · `Render`
+`Zustand` · `React Flow` · `Recharts` · `Zod` · `asyncio` · `Pydantic v2` · `ChromaDB` · `PySpark` · `LightGBM` · `NumPy` · `Pandas` · `YOLO11` · `OpenCV` · `Pytest` · `Render`
 
 </div>
 
@@ -155,7 +147,7 @@ Real-time detection & recognition using YOLO11, EfficientNet-B0 & OpenCV
 
 **Open Source**
 
-Validation rules, timezone fixes, PySpark tests & voice/agent reliability
+PySpark validation rules, job-queue isolation, RAG/agent fixes & LightGBM alignment
 
 </td>
 
@@ -202,13 +194,15 @@ Validation rules, timezone fixes, PySpark tests & voice/agent reliability
 
 # 🧩 Open-Source Contributions
 
-| Organization / Repo | Contribution | Status |
-| :--- | :--- | :--- |
-| **Databricks Labs** (`databrickslabs/dqx`) | [**PR #1761**](https://github.com/databrickslabs/dqx/pull/1761) — `fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr` (ISO-8601 UTC parsing + PySpark integration tests, closed #1756) | **MERGED into `main`** |
-| **Databricks Labs** (`databrickslabs/dqx`) | [**PR #1767**](https://github.com/databrickslabs/dqx/pull/1767) — `[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)` (array-size validation rules, PySpark tests & docs) | **MERGED into `main`** |
-| **Quay Labs** (`quaylabshq/orka`) | [**Issue #220**](https://github.com/quaylabshq/orka/issues/220) — Architectural design feedback for execution checkpoints & invariant/decision logs in coding agent handoffs | **DESIGN ADOPTED (PR #222)** |
-| **Bolna AI** (`bolna-ai/bolna`) | [**PR #1305**](https://github.com/bolna-ai/bolna/pull/1305) — `fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests` | **OPEN** |
-| **Bolna AI** (`bolna-ai/bolna`) | [**PR #1295**](https://github.com/bolna-ai/bolna/pull/1295) — `fix(rag): query knowledge base with latest caller turn on tool follow-ups` | **OPEN** |
+| Organization / Repo | Stream | Contribution | Status |
+| :--- | :--- | :--- | :--- |
+| **Databricks Labs** (`databrickslabs/dqx`) | Data Eng / PySpark | [**PR #1761**](https://github.com/databrickslabs/dqx/pull/1761) — `fix(checks): normalize Z offsets and detect hour-only timestamp limits in get_limit_expr` (ISO-8601 UTC parsing + PySpark integration tests, closed #1756) | **MERGED** |
+| **Databricks Labs** (`databrickslabs/dqx`) | Data Eng / PySpark | [**PR #1767**](https://github.com/databrickslabs/dqx/pull/1767) — `[CORE]: Generate size checks for ODCS array minItems and maxItems (#1755)` (array-size validation rules, PySpark tests & docs) | **MERGED** |
+| **Payload CMS** (`payloadcms/payload`) | Full-Stack / TS | [**PR #20366**](https://github.com/payloadcms/payload/pull/20366) — `fix: isolate per-job request state in runJobs` (per-job request/dataloader isolation + queue integration tests, fixes #20325) | **OPEN** |
+| **Bolna AI** (`bolna-ai/bolna`) | AI / RAG & Agents | [**PR #1295**](https://github.com/bolna-ai/bolna/pull/1295) — `fix(rag): query knowledge base with latest caller turn on tool follow-ups` | **OPEN** |
+| **Bolna AI** (`bolna-ai/bolna`) | Backend / Telephony | [**PR #1305**](https://github.com/bolna-ai/bolna/pull/1305) — `fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests` | **OPEN** |
+| **LightGBM** (`lightgbm-org/LightGBM`) | ML / Python | [**PR #7596**](https://github.com/lightgbm-org/LightGBM/pull/7596) — `preserve positional alignment in Dataset.add_features_from() for non-default pandas indexes` (fixes #7594) | **OPEN** |
+| **Quay Labs** (`quaylabshq/thencee`, formerly `orka`) | Agentic Design | [**Issue #220**](https://github.com/quaylabshq/thencee/issues/220) — Architectural feedback for execution checkpoints & invariant/decision logs in coding agent handoffs | **ADOPTED ([PR #222](https://github.com/quaylabshq/thencee/pull/222))** |
 
 ---
 
@@ -272,7 +266,7 @@ Asynchronous Python backend API engine (`POST /api/v1/agent/run`) executing mult
 
 <td width="50%" valign="top">
 
-## 🌾 AgriPulse
+## 🌾 AgriPulse *(Team Project)*
 
 Full-stack crop & environmental diagnostics dashboard combining **Express.js** REST APIs + **MongoDB** with live **ESP32** soil telemetry, weather APIs, and **EfficientNet-B0 / YOLO11** diagnostics.
 
@@ -320,11 +314,21 @@ Automated brand monitoring & security tool scanning domain registrations and web
 
 </tr>
 
+</table>
+
+<br/>
+
+<details>
+<summary><b>More Projects (Click to expand)</b></summary>
+
+<br/>
+
+<table width="100%">
 <tr>
 
 <td width="50%" valign="top">
 
-## 📋 AI Attendance Assistant
+### 📋 AI Attendance Assistant
 
 Touchless computer-vision attendance system capturing face verification via live camera feed and exporting timestamped attendance sheets.
 
@@ -338,7 +342,7 @@ Touchless computer-vision attendance system capturing face verification via live
 
 <td width="50%" valign="top">
 
-## ⛅ Weather Pro Max
+### ⛅ Weather Pro Max
 
 Responsive meteorological dashboard with real-time **OpenWeather API** updates, hourly/weekly forecasts, interactive maps, and trend charts.
 
@@ -351,8 +355,9 @@ Responsive meteorological dashboard with real-time **OpenWeather API** updates, 
 </td>
 
 </tr>
-
 </table>
+
+</details>
 
 ---
 
@@ -398,7 +403,7 @@ Responsive meteorological dashboard with real-time **OpenWeather API** updates, 
 
 ---
 
-# 🌱 Currently Exploring & 2026 Focus
+# 🌱 Currently Building & Exploring
 
 <div align="center">
 
@@ -434,10 +439,6 @@ Responsive meteorological dashboard with real-time **OpenWeather API** updates, 
 <a href="https://github.com/MohdShahnawaz7465">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=MohdShahnawaz7465&label=PROFILE%20VIEWS&color=58A6FF&style=flat-square" alt="Profile Views"/>
 
 <br/><br/>
 
