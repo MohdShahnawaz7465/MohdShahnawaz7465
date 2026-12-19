@@ -32,11 +32,6 @@
 
 ---
 
-<table width="100%">
-<tr>
-
-<td width="62%" valign="top">
-
 ## 🚀 About Me
 
 I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B.Tech CS & IT (2024–2028)** at **GL Bajaj Institute of Technology & Management** (Greater Noida, Delhi-NCR), focused on building scalable web platforms and applied AI systems.
@@ -45,36 +40,10 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 - 📊 **CGPA: 7.9 / 10**
 - 🧩 **Open-Source Contributor** — 2 Merged PRs @ **Databricks Labs (`dqx`)** · Open PRs @ **Payload CMS**, **Bolna AI** & **LightGBM** · Design adopted @ **Quay Labs (`thencee`)**
 - 🌐 **Full-Stack Web:** `React`, `Next.js`, `TypeScript`, `Node.js`, `Express.js`, `FastAPI`
-- 🤖 **Applied AI & ML:** `YOLO11`, `EfficientNet-B0`, `OpenCV`, `ChromaDB (RAG)`, `Agentic AI`
+- 🤖 **Applied AI & ML:** `LightGBM`, `Scikit-learn`, `YOLO11`, `EfficientNet-B0`, `OpenCV`, `ChromaDB (RAG)`, `Agentic AI`
 - 📍 **Greater Noida, Delhi-NCR** — Available immediately for Software, Full-Stack, or ML Engineering internships
 
-<br/>
-
 > 🚀 **Mission:** Building reliable full-stack platforms and applied AI pipelines backed by clean APIs and tests.
-
-</td>
-
-<td width="38%" align="center" valign="middle">
-
-<!-- PROFILE PHOTO -->
-<img
-  src="https://github.com/MohdShahnawaz7465.png"
-  width="240"
-  alt="Mohd Shahnawaz"
-/>
-
-<br/><br/>
-
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&height=2&color=58A6FF"
-  width="220"
-  alt=""
-/>
-
-</td>
-
-</tr>
-</table>
 
 ---
 
@@ -84,23 +53,70 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 
 ### 💻 Languages
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,cpp,java&perline=5" alt="Languages"/>
-
-<br/><br/>
+<table>
+  <tr>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=python" width="42" height="42" alt="Python"/><br/><sub><b>Python</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" alt="C++"/><br/><sub><b>C++</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=c" width="42" height="42" alt="C"/><br/><sub><b>C</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=java" width="42" height="42" alt="Java"/><br/><sub><b>Java</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL"/><br/><sub><b>SQL</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=bash" width="42" height="42" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
+  </tr>
+</table>
 
 ### 🌐 Frontend & Backend
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,nodejs,express,fastapi,flask&perline=9" alt="Frontend and Backend"/>
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=react" width="40" height="40" alt="React"/><br/><sub><b>React</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=nextjs" width="40" height="40" alt="Next.js"/><br/><sub><b>Next.js</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=tailwind" width="40" height="40" alt="Tailwind"/><br/><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=html" width="40" height="40" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=css" width="40" height="40" alt="CSS3"/><br/><sub><b>CSS3</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=nodejs" width="40" height="40" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=express" width="40" height="40" alt="Express"/><br/><sub><b>Express</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=fastapi" width="40" height="40" alt="FastAPI"/><br/><sub><b>FastAPI</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=flask" width="40" height="40" alt="Flask"/><br/><sub><b>Flask</b></sub></td>
+  </tr>
+</table>
 
-<br/><br/>
+### 🤖 AI, ML & Data
+
+<table>
+  <tr>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=sklearn" width="42" height="42" alt="Scikit-learn"/><br/><sub><b>Scikit-learn</b></sub></td>
+    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=pytorch" width="42" height="42" alt="PyTorch"/><br/><sub><b>PyTorch</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy"/><br/><sub><b>NumPy</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas"/><br/><sub><b>Pandas</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="42" height="42" alt="Jupyter"/><br/><sub><b>Jupyter</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="42" height="42" alt="OpenCV"/><br/><sub><b>OpenCV</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/duckdb/duckdb-original.svg" width="42" height="42" alt="DuckDB"/><br/><sub><b>DuckDB</b></sub></td>
+    <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="42" height="42" alt="Streamlit"/><br/><sub><b>Streamlit</b></sub></td>
+  </tr>
+</table>
 
 ### 🗄️ Databases, Cloud & Tools
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,docker,vercel,git,github,linux,vscode&perline=9" alt="Databases Cloud and Tools"/>
+<table>
+  <tr>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=github" width="40" height="40" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=linux" width="40" height="40" alt="Linux"/><br/><sub><b>Linux</b></sub></td>
+    <td align="center" width="80"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="40" height="40" alt="Pytest"/><br/><sub><b>Pytest</b></sub></td>
+    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=vscode" width="40" height="40" alt="VS Code"/><br/><sub><b>VS Code</b></sub></td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
 
-`Zustand` · `React Flow` · `Recharts` · `Zod` · `asyncio` · `Pydantic v2` · `ChromaDB` · `PySpark` · `LightGBM` · `NumPy` · `Pandas` · `YOLO11` · `OpenCV` · `Pytest` · `Render`
+`LightGBM` · `SHAP` · `MLflow` · `PySpark` · `ChromaDB` · `YOLO11` · `EfficientNet-B0` · `Pydantic v2` · `asyncio` · `Zod` · `Zustand` · `React Flow` · `Recharts` · `Render`
 
 </div>
 
@@ -158,18 +174,56 @@ PySpark validation rules, job-queue isolation, RAG/agent fixes & LightGBM alignm
 
 # 🌱 Currently Building & Exploring
 
+### 🚧 Active Builds
+
+<table width="100%">
+<tr>
+
+<td width="33%" valign="top">
+
+**🏢 Sentinel AI**  
+Multi-society isolation, QR visitor passes, **OpenCV** face recognition & gate-access audit logs.  
+`Python` `OpenCV` `CustomTkinter` `SQLite`  
+[View Repository →](https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system)
+
+</td>
+
+<td width="33%" valign="top">
+
+**📓 100 Days of ML**  
+Daily hands-on ML notebooks covering preprocessing, feature engineering & model experiments.  
+`Python` `Jupyter` `NumPy` `Pandas` `Scikit-learn`  
+[View Repository →](https://github.com/MohdShahnawaz7465/100-days-of-machine-learning)
+
+</td>
+
+<td width="33%" valign="top">
+
+**✈️ SkyCascade AI** *(In Progress)*  
+Flight delay ripple-effect predictor with tail-number tracking, quantile intervals & 4-tool RAG copilot.  
+`DuckDB` `LightGBM` `SHAP` `MLflow` `FastAPI` `Streamlit`
+
+</td>
+
+</tr>
+</table>
+
 <div align="center">
 
+### 🔧 Tech Currently In Use
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
 <img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
 <img src="https://img.shields.io/badge/LightGBM-4B8BBE?style=for-the-badge&logo=python&logoColor=white" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" alt="DuckDB"/>
 <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
 <img src="https://img.shields.io/badge/RAG_%26_Agents-58A6FF?style=for-the-badge&logo=openai&logoColor=0D1117" alt="RAG and Agents"/>
 
 <br/><br/>
 
-`DSA` · `System Design` · `Full-Stack TS` · `Agentic AI & RAG` · `Machine Learning` · `Open Source`
+`DSA` · `System Design` · `Multi-Society Auth` · `Quantile ML & Explainability` · `Agentic AI & RAG` · `Open Source`
 
 </div>
 
