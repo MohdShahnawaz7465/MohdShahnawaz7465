@@ -383,18 +383,6 @@ Smart society residential security desktop application featuring role-based modu
 
 </div>
 
-<br/>
-
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdShahnawaz7465&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
-  height="180"
-  alt="Top Languages"
-/>
-
-</div>
-
 ---
 
 # 🌐 Let's Connect
