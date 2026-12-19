@@ -156,37 +156,20 @@ PySpark validation rules, job-queue isolation, RAG/agent fixes & LightGBM alignm
 
 ---
 
-# 📊 GitHub Analytics
+# 🌱 Currently Building & Exploring
 
 <div align="center">
 
-<a href="https://github.com/MohdShahnawaz7465">
-<img
-  src="https://github-readme-stats.vercel.app/api?username=MohdShahnawaz7465&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github"
-  height="180"
-  alt="GitHub Stats"
-/>
-</a>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/LightGBM-4B8BBE?style=for-the-badge&logo=python&logoColor=white" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
+<img src="https://img.shields.io/badge/RAG_%26_Agents-58A6FF?style=for-the-badge&logo=openai&logoColor=0D1117" alt="RAG and Agents"/>
 
-<a href="https://github.com/MohdShahnawaz7465">
-<img
-  src="https://streak-stats.demolab.com/?user=MohdShahnawaz7465&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"
-  height="180"
-  alt="GitHub Streak"
-/>
-</a>
+<br/><br/>
 
-</div>
-
-<br/>
-
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdShahnawaz7465&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
-  height="180"
-  alt="Top Languages"
-/>
+`DSA` · `System Design` · `Full-Stack TS` · `Agentic AI & RAG` · `Machine Learning` · `Open Source`
 
 </div>
 
@@ -214,24 +197,6 @@ PySpark validation rules, job-queue isolation, RAG/agent fixes & LightGBM alignm
 
 <td width="50%" valign="top">
 
-## 🧭 Compass
-
-Interactive 7-step career readiness platform with **React Flow** skill roadmaps, **Recharts** radar charts, live **Sandpack** React editor test-drives, client-side PDF parsing, and **Zod**-validated Next.js API routes.
-
-**Tech:** `Next.js 16` `React 19` `TypeScript 5` `Tailwind CSS 4` `Zustand`
-
-<br/>
-
-<a href="https://github.com/MohdShahnawaz7465/career-compass">⭐ GitHub Repository</a>
-&nbsp; · &nbsp;
-<a href="https://career-compass-puce-eta.vercel.app/">🔴 Live Demo</a>
-&nbsp; · &nbsp;
-<a href="https://youtu.be/ZD1f9yL1vBE">▶ Video</a>
-
-</td>
-
-<td width="50%" valign="top">
-
 ## 📹 ChronoVideo
 
 Full-stack time-indexed lecture search platform with custom responsive SPA UI, async **FastAPI** REST APIs, **ChromaDB** semantic timestamp deep-linking, and printable **PyMuPDF** notes.
@@ -246,10 +211,6 @@ Full-stack time-indexed lecture search platform with custom responsive SPA UI, a
 
 </td>
 
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
 ## 🤖 Agentic Web Scout
@@ -263,6 +224,10 @@ Asynchronous Python backend API engine (`POST /api/v1/agent/run`) executing mult
 <a href="https://github.com/MohdShahnawaz7465/agentic-web-scout">⭐ GitHub Repository</a>
 
 </td>
+
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -280,10 +245,6 @@ Full-stack crop & environmental diagnostics dashboard combining **Express.js** R
 
 </td>
 
-</tr>
-
-<tr>
-
 <td width="50%" valign="top">
 
 ## 🏢 Sentinel AI
@@ -298,66 +259,9 @@ Smart society residential security desktop application featuring role-based modu
 
 </td>
 
-<td width="50%" valign="top">
-
-## 🛡️ BrandSentinel
-
-Automated brand monitoring & security tool scanning domain registrations and web indices for lookalikes, impersonation risks, and exposed credentials.
-
-**Tech:** `JavaScript` `Node.js` `Web Intelligence` `Automation`
-
-<br/>
-
-<a href="https://github.com/MohdShahnawaz7465/brandsentinel">⭐ GitHub Repository</a>
-
-</td>
-
 </tr>
 
 </table>
-
-<br/>
-
-<details>
-<summary><b>More Projects (Click to expand)</b></summary>
-
-<br/>
-
-<table width="100%">
-<tr>
-
-<td width="50%" valign="top">
-
-### 📋 AI Attendance Assistant
-
-Touchless computer-vision attendance system capturing face verification via live camera feed and exporting timestamped attendance sheets.
-
-**Tech:** `Python` `OpenCV` `Automation`
-
-<br/>
-
-<a href="https://github.com/MohdShahnawaz7465/AI_Attendance_Assistant">⭐ GitHub Repository</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### ⛅ Weather Pro Max
-
-Responsive meteorological dashboard with real-time **OpenWeather API** updates, hourly/weekly forecasts, interactive maps, and trend charts.
-
-**Tech:** `JavaScript` `OpenWeather API` `Data Visualization`
-
-<br/>
-
-<a href="https://github.com/MohdShahnawaz7465/weather-pro-max">⭐ GitHub Repository</a>
-
-</td>
-
-</tr>
-</table>
-
-</details>
 
 ---
 
@@ -403,18 +307,37 @@ Responsive meteorological dashboard with real-time **OpenWeather API** updates, 
 
 ---
 
-# 🌱 Currently Building & Exploring
+# 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="PySpark"/>
-<img src="https://img.shields.io/badge/RAG_%26_Agents-58A6FF?style=for-the-badge&logo=openai&logoColor=0D1117" alt="RAG and Agents"/>
+<a href="https://github.com/MohdShahnawaz7465">
+<img
+  src="https://github-readme-stats.vercel.app/api?username=MohdShahnawaz7465&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github"
+  height="180"
+  alt="GitHub Stats"
+/>
+</a>
 
-<br/><br/>
+<a href="https://github.com/MohdShahnawaz7465">
+<img
+  src="https://streak-stats.demolab.com/?user=MohdShahnawaz7465&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"
+  height="180"
+  alt="GitHub Streak"
+/>
+</a>
 
-`DSA` · `Full-Stack Web` · `Backend APIs` · `Applied AI & RAG` · `Computer Vision` · `Open Source`
+</div>
+
+<br/>
+
+<div align="center">
+
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohdShahnawaz7465&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
+  height="180"
+  alt="Top Languages"
+/>
 
 </div>
 
