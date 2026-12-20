@@ -4,7 +4,7 @@
 
 ### 💻 Full-Stack Developer · ML Engineer · Open-Source Contributor
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+Modern+Web+Apps+%26+Applied+AI+Systems;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+FastAPI;Computer+Vision+(YOLO11%2C+EfficientNet)+%26+RAG+Pipelines;Merged+PRs+%40+Databricks+(dqx)+%C2%B7+Open+PRs+%40+Payload%2C+Bolna+%26+LightGBM" alt="Typing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Building+Modern+Web+Apps+%26+Applied+AI+Systems;React+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+FastAPI;Computer+Vision+(YOLO11%2C+EfficientNet)+%26+RAG+Pipelines;Merged+PRs+%40+Databricks+(dqx)+%C2%B7+Open+PRs+%40+Payload+%26+Bolna" alt="Typing Animation"/>
 
 <br/><br/>
 
@@ -38,7 +38,7 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 
 - 🎓 **B.Tech CS & IT (2024–2028)** — GL Bajaj Institute of Technology & Management
 - 📊 **CGPA: 7.9 / 10**
-- 🧩 **Open-Source Contributor** — 2 Merged PRs @ **Databricks Labs (`dqx`)** · Open PRs @ **Payload CMS**, **Bolna AI** & **LightGBM** · Design adopted @ **Quay Labs (`thencee`)**
+- 🧩 **Open-Source Contributor** — 2 Merged PRs @ **Databricks Labs (`dqx`)** · Open PRs @ **Payload CMS** & **Bolna AI** · Design adopted @ **Quay Labs (`thencee`)**
 - 🌐 **Full-Stack Web:** `React`, `Next.js`, `TypeScript`, `Node.js`, `Express.js`, `FastAPI`
 - 🤖 **Applied AI & ML:** `LightGBM`, `Scikit-learn`, `YOLO11`, `EfficientNet-B0`, `OpenCV`, `ChromaDB (RAG)`, `Agentic AI`
 - 📍 **Greater Noida, Delhi-NCR** — Available immediately for Software, Full-Stack, or ML Engineering internships
@@ -163,7 +163,7 @@ Real-time detection & recognition using YOLO11, EfficientNet-B0 & OpenCV
 
 **Open Source**
 
-PySpark validation rules, job-queue isolation, RAG/agent fixes & LightGBM alignment
+PySpark validation rules, job-queue isolation, RAG/agent fixes & telephony hardening
 
 </td>
 
@@ -238,7 +238,6 @@ Flight delay ripple-effect predictor with tail-number tracking, quantile interva
 | **Payload CMS** (`payloadcms/payload`) | Full-Stack / TS | [**PR #20366**](https://github.com/payloadcms/payload/pull/20366) — `fix: isolate per-job request state in runJobs` (per-job request/dataloader isolation + queue integration tests, fixes #20325) | **OPEN** |
 | **Bolna AI** (`bolna-ai/bolna`) | AI / RAG & Agents | [**PR #1295**](https://github.com/bolna-ai/bolna/pull/1295) — `fix(rag): query knowledge base with latest caller turn on tool follow-ups` | **OPEN** |
 | **Bolna AI** (`bolna-ai/bolna`) | Backend / Telephony | [**PR #1305**](https://github.com/bolna-ai/bolna/pull/1305) — `fix(exotel): harden AgentStream lifecycle, WAV stripping, and add unit tests` | **OPEN** |
-| **LightGBM** (`lightgbm-org/LightGBM`) | ML / Python | [**PR #7596**](https://github.com/lightgbm-org/LightGBM/pull/7596) — `preserve positional alignment in Dataset.add_features_from() for non-default pandas indexes` (fixes #7594) | **OPEN** |
 | **Quay Labs** (`quaylabshq/thencee`, formerly `orka`) | Agentic Design | [**Issue #220**](https://github.com/quaylabshq/thencee/issues/220) — Architectural feedback for execution checkpoints & invariant/decision logs in coding agent handoffs | **ADOPTED ([PR #222](https://github.com/quaylabshq/thencee/pull/222))** |
 
 ---
