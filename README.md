@@ -56,13 +56,9 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
 <table>
   <tr>
     <td align="center" width="84"><img src="https://skillicons.dev/icons?i=python" width="42" height="42" alt="Python"/><br/><sub><b>Python</b></sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript"/><br/><sub><b>TypeScript</b></sub></td>
     <td align="center" width="84"><img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
     <td align="center" width="84"><img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" alt="C++"/><br/><sub><b>C++</b></sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=c" width="42" height="42" alt="C"/><br/><sub><b>C</b></sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=java" width="42" height="42" alt="Java"/><br/><sub><b>Java</b></sub></td>
     <td align="center" width="84"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" width="42" height="42" alt="SQL"/><br/><sub><b>SQL</b></sub></td>
-    <td align="center" width="84"><img src="https://skillicons.dev/icons?i=bash" width="42" height="42" alt="Bash"/><br/><sub><b>Bash</b></sub></td>
   </tr>
 </table>
 
