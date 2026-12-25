@@ -99,7 +99,6 @@ I'm a **Full-Stack Software Developer & Machine Learning Engineer** pursuing **B
   <tr>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB"/><br/><sub><b>MongoDB</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=mysql" width="40" height="40" alt="MySQL"/><br/><sub><b>MySQL</b></sub></td>
-    <td align="center" width="80"><img src="https://skillicons.dev/icons?i=sqlite" width="40" height="40" alt="SQLite"/><br/><sub><b>SQLite</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=docker" width="40" height="40" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="Vercel"/><br/><sub><b>Vercel</b></sub></td>
     <td align="center" width="80"><img src="https://skillicons.dev/icons?i=git" width="40" height="40" alt="Git"/><br/><sub><b>Git</b></sub></td>
