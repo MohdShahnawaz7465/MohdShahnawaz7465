@@ -271,6 +271,8 @@ Asynchronous Python backend API engine (`POST /api/v1/agent/run`) executing mult
 <br/>
 
 <a href="https://github.com/MohdShahnawaz7465/agentic-web-scout">⭐ GitHub Repository</a>
+&nbsp; · &nbsp;
+<a href="https://www.agensi.io/skills/agentic-web-scout">🟢 Live on Agensi.io</a>
 
 </td>
 
