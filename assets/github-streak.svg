@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-label="MohdShahnawaz7465's GitHub Streak">
+  <title>MohdShahnawaz7465's GitHub Streak</title>
+  <rect x="0.5" y="0.5" width="419" height="179" rx="10" fill="#0D1117" stroke="#21262D"/>
+
+  <line x1="140" y1="28" x2="140" y2="152" stroke="#21262D" stroke-width="1"/>
+  <line x1="280" y1="28" x2="280" y2="152" stroke="#21262D" stroke-width="1"/>
+
+  <g font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <!-- Left: Total Contributions -->
+    <text x="70" y="79" fill="#F0F6FC" font-size="27" font-weight="700">582</text>
+    <text x="70" y="106" fill="#C9D1D9" font-size="11" font-weight="600">Total Contributions</text>
+    <text x="70" y="128" fill="#8B949E" font-size="10">Dec 21 – Dec 26</text>
+
+    <!-- Center: Current Streak -->
+    <circle cx="210" cy="68" r="36" fill="none" stroke="#58A6FF" stroke-width="4.5"/>
+    <rect x="196" y="25" width="28" height="14" rx="7" fill="#0D1117"/>
+    <path d="M210 20 C213 26, 217 28, 215 35 C214 38, 211 39, 210 39 C207 39, 204 36, 205 32 C205.5 29, 207 28, 208 27 C208.5 25, 209 22, 210 20 Z" fill="#58A6FF"/>
+    <text x="210" y="76" fill="#F0F6FC" font-size="26" font-weight="700">47</text>
+    <text x="210" y="124" fill="#58A6FF" font-size="12" font-weight="700">Current Streak</text>
+    <text x="210" y="144" fill="#8B949E" font-size="10">Nov 10 – Dec 26</text>
+
+    <!-- Right: Longest Streak -->
+    <text x="350" y="79" fill="#F0F6FC" font-size="27" font-weight="700">47</text>
+    <text x="350" y="106" fill="#C9D1D9" font-size="11" font-weight="600">Longest Streak</text>
+    <text x="350" y="128" fill="#8B949E" font-size="10">Nov 10 – Dec 26</text>
+  </g>
+</svg>

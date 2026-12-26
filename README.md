@@ -363,19 +363,11 @@ Smart society residential security desktop application featuring role-based modu
 <div align="center">
 
 <a href="https://github.com/MohdShahnawaz7465">
-<img
-  src="https://github-readme-stats.vercel.app/api?username=MohdShahnawaz7465&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&rank_icon=github"
-  height="180"
-  alt="GitHub Stats"
-/>
+  <img src="./assets/github-stats.svg" height="180" alt="GitHub Stats" />
 </a>
 
 <a href="https://github.com/MohdShahnawaz7465">
-<img
-  src="https://streak-stats.demolab.com/?user=MohdShahnawaz7465&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF"
-  height="180"
-  alt="GitHub Streak"
-/>
+  <img src="./assets/github-streak.svg" height="180" alt="GitHub Streak" />
 </a>
 
 </div>

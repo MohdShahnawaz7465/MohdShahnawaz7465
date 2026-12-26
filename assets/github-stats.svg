@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180" role="img" aria-label="MohdShahnawaz7465's GitHub Stats">
+  <title>MohdShahnawaz7465's GitHub Stats</title>
+  <rect x="0.5" y="0.5" width="419" height="179" rx="10" fill="#0D1117" stroke="#21262D"/>
+  <text x="22" y="34" fill="#58A6FF" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600">MohdShahnawaz7465&#39;s GitHub Stats</text>
+  <text x="398" y="34" text-anchor="end" fill="#6E7681" font-family="Consolas, ui-monospace, monospace" font-size="10">Updated Dec 26</text>
+
+  <g font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="13.5">
+    <text x="22" y="68" fill="#C9D1D9">Contributions (1y)</text>
+    <text x="246" y="68" text-anchor="end" fill="#F0F6FC" font-weight="700">582</text>
+
+    <text x="22" y="96" fill="#C9D1D9">Active Days (1y)</text>
+    <text x="246" y="96" text-anchor="end" fill="#F0F6FC" font-weight="700">115</text>
+
+    <text x="22" y="124" fill="#C9D1D9">Public Repositories</text>
+    <text x="246" y="124" text-anchor="end" fill="#F0F6FC" font-weight="700">22</text>
+
+    <text x="22" y="152" fill="#C9D1D9">Stars · Followers</text>
+    <text x="246" y="152" text-anchor="end" fill="#F0F6FC" font-weight="700">18 · 13</text>
+  </g>
+
+  <line x1="270" y1="54" x2="270" y2="154" stroke="#21262D" stroke-width="1"/>
+
+  <g transform="translate(338, 102)">
+    <circle r="40" fill="none" stroke="#21262D" stroke-width="6"/>
+    <circle r="40" fill="none" stroke="#58A6FF" stroke-width="6" stroke-dasharray="196 251" stroke-linecap="round" transform="rotate(-90)"/>
+    <text y="-2" text-anchor="middle" fill="#F0F6FC" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="22" font-weight="700">582</text>
+    <text y="16" text-anchor="middle" fill="#8B949E" font-family="Segoe UI, Ubuntu, -apple-system, Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="0.5">CONTRIBUTIONS</text>
+  </g>
+</svg>
