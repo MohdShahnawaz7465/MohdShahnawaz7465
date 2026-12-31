@@ -246,9 +246,47 @@ Flight delay ripple-effect predictor with tail-number tracking, quantile interva
 
 <td width="50%" valign="top">
 
+## 🧭 Compass (`v0.3.0`)
+
+7-step honest career readiness platform across **13 balanced tracks** (Tech, Hardware, Healthcare/Pharma, Finance/Marketing, Design) with **domain-native mini-labs**, deterministic scoring, live `/api/jobs` feed, spaced-repetition flashcards, and exportable Skill Passports.
+
+**Tech:** `Next.js 16` `React 19` `TypeScript` `Gemini` `Supabase` `React Flow`
+
+<br/>
+
+<a href="https://github.com/MohdShahnawaz7465/career-compass">⭐ GitHub Repository</a>
+&nbsp; · &nbsp;
+<a href="https://career-compass-puce-eta.vercel.app">🔴 Live Demo</a>
+&nbsp; · &nbsp;
+<a href="https://youtu.be/ZD1f9yL1vBE">🎥 Video</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🛡️ BrandSentinel (`v1.1.0`)
+
+Enterprise brand-governance & claim-compliance platform with **dual JS/Python engine parity**, 52/52 claim benchmark, PII redaction receipts, RBAC Legal approval chain, and WCAG checks.
+
+**Tech:** `JavaScript` `FastAPI` `Python` `PostgreSQL` `Playwright`
+
+<br/>
+
+<a href="https://github.com/MohdShahnawaz7465/brandsentinel">⭐ GitHub Repository</a>
+&nbsp; · &nbsp;
+<a href="https://brandsentinel-app.vercel.app">🔴 Live Demo</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
 ## 📹 ChronoVideo
 
-Full-stack time-indexed lecture search platform with custom responsive SPA UI, async **FastAPI** REST APIs, **ChromaDB** semantic timestamp deep-linking, and printable **PyMuPDF** notes.
+Full-stack time-indexed lecture search platform with custom responsive SPA UI, **FastAPI** REST APIs, **ChromaDB** semantic timestamp deep-linking, and printable **ReportLab/PyMuPDF** notes.
 
 **Tech:** `FastAPI` `Python` `ChromaDB` `Whisper` `Gemini / Groq`
 
@@ -264,7 +302,7 @@ Full-stack time-indexed lecture search platform with custom responsive SPA UI, a
 
 ## 🤖 Agentic Web Scout
 
-Asynchronous Python backend API engine (`POST /api/v1/agent/run`) executing multi-step ReAct crawl plans with strict **Pydantic v2** validation, **Pytest** suite, and multi-stage **Docker** build.
+Asynchronous Python scraping & structured intelligence API (`POST /api/v1/agent/run`) with **SSRF guards**, strict **Pydantic v2** schemas, **Pytest** suite, CI, and non-root **Docker** build.
 
 **Tech:** `Python` `FastAPI` `asyncio` `Pydantic v2` `Docker`
 
@@ -284,6 +322,20 @@ Asynchronous Python backend API engine (`POST /api/v1/agent/run`) executing mult
 
 <td width="50%" valign="top">
 
+## 🏢 Sentinel AI
+
+Smart society residential security platform with **YuNet + SFace 128-D** deep face recognition, **FastAPI** resident & guard portals, scoped HMAC tokens, QR passes, and multi-society isolation.
+
+**Tech:** `Python` `FastAPI` `OpenCV` `CustomTkinter` `SQLite`
+
+<br/>
+
+<a href="https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system">⭐ GitHub Repository</a>
+
+</td>
+
+<td width="50%" valign="top">
+
 ## 🌾 AgriPulse *(Team Project)*
 
 Full-stack crop & environmental diagnostics dashboard combining **Express.js** REST APIs + **MongoDB** with live **ESP32** soil telemetry, weather APIs, and **EfficientNet-B0 / YOLO11** diagnostics.
@@ -295,20 +347,6 @@ Full-stack crop & environmental diagnostics dashboard combining **Express.js** R
 <a href="https://github.com/ommaurya2580-beep/AGRI-MOIST-SOIL-DASHBOARD">⭐ GitHub Repository</a>
 &nbsp; · &nbsp;
 <a href="https://agri-moist-soil-dashboard.vercel.app/weather-sync">🔴 Live Demo</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🏢 Sentinel AI
-
-Smart society residential security desktop application featuring role-based modules, QR visitor passes, **OpenCV (LBPH)** face recognition, and **SQLite** audit logging.
-
-**Tech:** `Python` `OpenCV` `CustomTkinter` `SQLite` `QR Code`
-
-<br/>
-
-<a href="https://github.com/MohdShahnawaz7465/Sentinel-ai-smart-society-security-system">⭐ GitHub Repository</a>
 
 </td>
 
